@@ -158,8 +158,15 @@ const musicPlayer = () => {
     };
 
     const changeTrack = (direction) => {
-        currentMusicId = ((currentMusicId - 1 + direction + musics.length) % musics.length) + 1;
-        playMusic(currentMusicId);
+        const currentIndex = musics.findIndex(
+            music => music.id === currentMusicId
+        );
+
+        if (currentIndex === -1) return;
+
+        const nextIndex = (currentIndex + direction + musics.length) % musics.length;
+
+        playMusic(musics[nextIndex].id);
     };
 
     const updatePlaybackUI = (isPlaying) => {
