@@ -4,7 +4,7 @@
     "title": "Mossy Runner",
     "genre": "Cyberpunk",
     "audio": "/audio/track-01-mossy-runner.mp3",
-    "cover": "/images/covers/cover-01.png",
+    "cover": "/images/covers/cover-01.webp",
     "plays": 1240
   },
   {
@@ -12,7 +12,7 @@
     "title": "Ember Thunder",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-02-ember-thunder.mp3",
-    "cover": "/images/covers/cover-02.png",
+    "cover": "/images/covers/cover-02.webp",
     "plays": 980
   },
   {
@@ -20,7 +20,7 @@
     "title": "Crimson Horizon",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-03-crimson-horizon.mp3",
-    "cover": "/images/covers/cover-03.png",
+    "cover": "/images/covers/cover-03.webp",
     "plays": 1560
   },
   {
@@ -28,7 +28,7 @@
     "title": "Sleepy Spark",
     "genre": "Ambient",
     "audio": "/audio/track-04-sleepy-spark.mp3",
-    "cover": "/images/covers/cover-04.png",
+    "cover": "/images/covers/cover-04.webp",
     "plays": 760
   },
   {
@@ -36,7 +36,7 @@
     "title": "Frozen Anthem",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-05-frozen-anthem.mp3",
-    "cover": "/images/covers/cover-05.png",
+    "cover": "/images/covers/cover-05.webp",
     "plays": 1890
   },
   {
@@ -44,7 +44,7 @@
     "title": "Glass Bridge",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-06-glass-bridge.mp3",
-    "cover": "/images/covers/cover-06.png",
+    "cover": "/images/covers/cover-06.webp",
     "plays": 1120
   },
   {
@@ -52,7 +52,7 @@
     "title": "Ivory Summit",
     "genre": "Ambient",
     "audio": "/audio/track-07-ivory-summit.mp3",
-    "cover": "/images/covers/cover-07.png",
+    "cover": "/images/covers/cover-07.webp",
     "plays": 870
   },
   {
@@ -60,7 +60,7 @@
     "title": "Coastal Tundra",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-08-coastal-tundra.mp3",
-    "cover": "/images/covers/cover-08.png",
+    "cover": "/images/covers/cover-08.webp",
     "plays": 1430
   },
   {
@@ -68,7 +68,7 @@
     "title": "Golden Canvas",
     "genre": "Cyberpunk",
     "audio": "/audio/track-09-golden-canvas.mp3",
-    "cover": "/images/covers/cover-09.png",
+    "cover": "/images/covers/cover-09.webp",
     "plays": 2100
   },
   {
@@ -76,7 +76,7 @@
     "title": "Northern Satellite",
     "genre": "Ambient",
     "audio": "/audio/track-10-northern-satellite.mp3",
-    "cover": "/images/covers/cover-10.png",
+    "cover": "/images/covers/cover-10.webp",
     "plays": 920
   },
   {
@@ -84,7 +84,7 @@
     "title": "Wandering Garden",
     "genre": "Ambient",
     "audio": "/audio/track-11-wandering-garden.mp3",
-    "cover": "/images/covers/cover-11.png",
+    "cover": "/images/covers/cover-11.webp",
     "plays": 680
   },
   {
@@ -92,7 +92,7 @@
     "title": "Phantom Cascade",
     "genre": "Cyberpunk",
     "audio": "/audio/track-12-phantom-cascade.mp3",
-    "cover": "/images/covers/cover-12.png",
+    "cover": "/images/covers/cover-12.webp",
     "plays": 1750
   },
   {
@@ -100,7 +100,7 @@
     "title": "Stormy Motion",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-13-stormy-motion.mp3",
-    "cover": "/images/covers/cover-13.png",
+    "cover": "/images/covers/cover-13.webp",
     "plays": 1340
   },
   {
@@ -108,7 +108,7 @@
     "title": "Rising Voyage",
     "genre": "Cyberpunk",
     "audio": "/audio/track-14-rising-voyage.mp3",
-    "cover": "/images/covers/cover-14.png",
+    "cover": "/images/covers/cover-14.webp",
     "plays": 1980
   },
   {
@@ -116,7 +116,7 @@
     "title": "Dusty Engine",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-15-dusty-engine.mp3",
-    "cover": "/images/covers/cover-15.png",
+    "cover": "/images/covers/cover-15.webp",
     "plays": 1050
   },
   {
@@ -124,7 +124,7 @@
     "title": "Electric Horizon",
     "genre": "Cyberpunk",
     "audio": "/audio/track-16-electric-horizon.mp3",
-    "cover": "/images/covers/cover-16.png",
+    "cover": "/images/covers/cover-16.webp",
     "plays": 2250
   },
   {
@@ -132,7 +132,7 @@
     "title": "Sleepy Comet",
     "genre": "Ambient",
     "audio": "/audio/track-17-sleepy-comet.mp3",
-    "cover": "/images/covers/cover-17.png",
+    "cover": "/images/covers/cover-17.webp",
     "plays": 810
   },
   {
@@ -140,7 +140,7 @@
     "title": "Lucky Signal",
     "genre": "Cyberpunk",
     "audio": "/audio/track-18-lucky-signal.mp3",
-    "cover": "/images/covers/cover-18.png",
+    "cover": "/images/covers/cover-18.webp",
     "plays": 1640
   },
   {
@@ -148,7 +148,7 @@
     "title": "Slow Summit",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-19-slow-summit.mp3",
-    "cover": "/images/covers/cover-19.png",
+    "cover": "/images/covers/cover-19.webp",
     "plays": 1180
   },
   {
@@ -156,7 +156,7 @@
     "title": "Golden Current",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-20-golden-current.mp3",
-    "cover": "/images/covers/cover-20.png",
+    "cover": "/images/covers/cover-20.webp",
     "plays": 1520
   },
   {
@@ -164,7 +164,7 @@
     "title": "Paper Blueprint",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-21-paper-blueprint.mp3",
-    "cover": "/images/covers/cover-21.png",
+    "cover": "/images/covers/cover-21.webp",
     "plays": 890
   },
   {
@@ -172,7 +172,7 @@
     "title": "Gentle Carousel",
     "genre": "Cinematic Orchestral",
     "audio": "/audio/track-22-gentle-carousel.mp3",
-    "cover": "/images/covers/cover-22.png",
+    "cover": "/images/covers/cover-22.webp",
     "plays": 1320
   },
   {
@@ -180,7 +180,7 @@
     "title": "Stormy Harbor",
     "genre": "Lo-fi Hip-hop",
     "audio": "/audio/track-23-stormy-harbor.mp3",
-    "cover": "/images/covers/cover-23.png",
+    "cover": "/images/covers/cover-23.webp",
     "plays": 960
   },
   {
@@ -188,7 +188,7 @@
     "title": "Heavy Current",
     "genre": "Ambient",
     "audio": "/audio/track-24-heavy-current.mp3",
-    "cover": "/images/covers/cover-24.png",
+    "cover": "/images/covers/cover-24.webp",
     "plays": 1450
   }
 ]
