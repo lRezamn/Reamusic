@@ -279,7 +279,7 @@ const search = () => {
                                 </div>
                             </div>
                             <div class="play-btn">
-                                <button class="rounded-full bg-violet-600 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-900 transition duration-400 cursor-pointer">Play</button>
+                                <button type="button" aria-label="Play ${music.title}" class="rounded-full bg-violet-600 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-900 transition duration-400 cursor-pointer">Play</button>
                             </div>
                         </div>
                         <hr>
@@ -314,9 +314,9 @@ const musicSlider = (musics, className) => {
                         <svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
                     </div>
                     <div class="music-cover-filter w-full h-full flex justify-end md:justify-center items-end md:items-center rounded-xl border border-slate-300 bg-black/25 md:hover:bg-black/80 group absolute top-0 transition duration-400">
-                        <span class="m-1 md:m-0 md:w-13 md:h-13 flex justify-center items-center md:rounded-full md:bg-violet-600 md:hover:bg-violet-900 cursor-pointer md:border md:border-white transition duration-400 md:opacity-0 md:group-hover:opacity-100" title="play">
+                        <button type="button" aria-label="Play ${music.title}" class="m-1 md:m-0 md:w-13 md:h-13 flex justify-center items-center md:rounded-full md:bg-violet-600 md:hover:bg-violet-900 cursor-pointer md:border md:border-white transition duration-400 md:opacity-0 md:group-hover:opacity-100" title="play">
                             <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="#7f22fe" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play preview-icon"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>
-                        </span>
+                        </button>
                     </div>
                 </div>
                 <div class="music-name">${music.title}</div>
@@ -351,12 +351,12 @@ const genresSlider = () => {
     genres.forEach((genre) => {
         if (genre === currentGenre) {
             genresContainer.insertAdjacentHTML("beforeend", `
-                  <div class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 border rounded-xl text-violet-600 border-violet-600 bg-violet-200 transition duration-300">${genre}</div>
+                  <button type="button" aria-pressed="true" class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 border rounded-xl text-violet-600 border-violet-600 bg-violet-200 transition duration-300">${genre}</button>
         `)
         }
         else {
             genresContainer.insertAdjacentHTML("beforeend", `
-                  <div class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 bg-white/20 border rounded-xl cursor-pointer hover:text-violet-600 hover:hover:border-violet-600 hover:bg-violet-200 transition duration-300">${genre}</div>
+                  <button type="button" aria-pressed="false" class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 bg-white/20 border rounded-xl cursor-pointer hover:text-violet-600 hover:hover:border-violet-600 hover:bg-violet-200 transition duration-300">${genre}</button>
         `)
             genresContainer.lastElementChild.addEventListener("click",() => {
                 currentGenre = genre
