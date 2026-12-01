@@ -353,12 +353,12 @@ const genresSlider = () => {
     genres.forEach((genre) => {
         if (genre === currentGenre) {
             genresContainer.insertAdjacentHTML("beforeend", `
-                  <button type="button" aria-pressed="true" class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 border rounded-xl text-violet-600 border-violet-600 bg-violet-200 transition duration-300">${genre}</button>
+                  <button type="button" aria-pressed="true" class="text-xs md:text-sm font-bold my-1 py-2 px-3 mx-2 rounded-xl text-gray-400 transition duration-300">${genre}</button>
         `)
         }
         else {
             genresContainer.insertAdjacentHTML("beforeend", `
-                  <button type="button" aria-pressed="false" class="text-xs md:text-sm font-bold my-1 py-1 px-2 mx-2 bg-white/20 border rounded-xl cursor-pointer hover:text-violet-600 hover:hover:border-violet-600 hover:bg-violet-200 transition duration-300">${genre}</button>
+                  <button type="button" aria-pressed="false" class="text-xs md:text-sm font-bold my-1 py-2 px-3 mx-2 bg-slate-900  rounded-xl cursor-pointer hover:text-gray-400 hover:bg-transparent transition duration-300">${genre}</button>
         `)
             genresContainer.lastElementChild.addEventListener("click",() => {
                 currentGenre = genre
