@@ -90,66 +90,68 @@
   <header class="container m-auto z-10">
     <div class="flex justify-between items-center w-full h-10 sm:h-12.5 lg:h-15 px-2.5 lg:px-5 border-slate-300 border-b bg-slate-900">
       <div class="logo h-full p-0.5">
-        <img class="h-full" src="/images/logo/Reamusic-logo.png" alt="Reamusic-logo">
+        <img class="h-full" src="/images/logo/Reamusic-logo.png" alt="Reamusic">
       </div>
       <button type="button" class="search-icon" aria-label="Search music">
         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
       </button>
     </div>
   </header>
-  <section class="hero-section container m-auto relative">
-    <img class="w-full h-100 sm:h-125 md:h-150 lg:h-180 xl:h-auto 2xl:h-216 contrast-125" src="/images/hero/Reamusic-Hero.png" alt="">
-    <div class="absolute w-full h-full bg-linear-to-r from-black/95 via-black/25 to-black/10 top-0"></div>
-    <div class="hero-text absolute w-full top-4/10 p-1 px-5 sm:px-7.5 lg:px-10 z-10">
-      <p class="text-md lg:text-xl text-gray-400">Good Music. Better Mood</p>
-      <p class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-2">
-        Discover Your
-        <br>
-        <span class="text-violet-600">Soundtracks</span>
-      </p>
-      <p class="text-md lg:text-xl text-gray-400">Explore, play and enjoy your favourite music all in one place.</p>
-    </div>
-  </section>
-  <section id="search" class="search container flex justify-center m-auto pt-15 mb-10 relative z-20">
-    <div class="search-input w-full lg:w-3xl h-12.5 mx-5 sm:mx-7.5">
-      <label for="search-input" class="sr-only">Search music</label>
-      <input class="w-full h-full border border-slate-300 bg-slate-900 p-3 rounded-xl text-slate-300" type="search" name="search" id="search-input" placeholder="Search...">
-    </div>
-    <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-slate-300 bg-slate-900 scrollbar-thin overflow-auto scrollbar-thumb-slate-800 scrollbar-track-slate-300 absolute top-27.5 z-10 hidden">
-      <button type="button" class="search-result-close-icon absolute right-1 top-1 cursor-pointer" aria-label="Close search results" >
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-      </button>
-      <p class="search-result-title text-center text-lg mt-36.5" aria-live="polite">search for musics, genres, ...</p>
-      <div class="search-result-wrapper" aria-live="polite" aria-atomic="false"></div>
-    </div>
-  </section>
-  <section class="genres container m-auto my-15 px-5 sm:px-7.5 lg:px-10">
-    <div class="genres-text text-2xl mt-15 mb-5 flex items-baseline">
-      <span class="mr-2">Genres</span>
-      <div class="genres-container flex text-nowrap overflow-x-auto [&::-webkit-scrollbar]:opacity-0 scrollbar-none"></div>
-    </div>
-    <div class="swiper genres-slider">
-      <div class="swiper-wrapper">
-
+  <main class="container m-auto">
+    <section class="hero-section relative">
+      <img class="w-full h-100 sm:h-125 md:h-150 lg:h-180 xl:h-auto 2xl:h-216 contrast-125" src="/images/hero/Reamusic-Hero.png" alt="">
+      <div class="absolute w-full h-full bg-linear-to-r from-black/95 via-black/25 to-black/10 top-0"></div>
+      <div class="hero-text absolute w-full top-4/10 p-1 px-5 sm:px-7.5 lg:px-10 z-10">
+        <p class="text-md lg:text-xl text-gray-400">Good Music. Better Mood</p>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-2">
+          Discover Your
+          <br>
+          <span class="text-violet-600">Soundtracks</span>
+        </h1>
+        <p class="text-md lg:text-xl text-gray-400">Explore, play and enjoy your favourite music all in one place.</p>
       </div>
-    </div>
-  </section>
-  <section class="recently-added container m-auto my-15 px-5 sm:px-7.5 lg:px-10">
-    <p class="text-2xl mt-15 mb-5">Recently Added</p>
-    <div class="swiper recently-added-slider">
-      <div class="swiper-wrapper">
-
+    </section>
+    <section id="search" class="search flex justify-center pt-15 mb-10 relative z-20">
+      <div class="search-input w-full lg:w-3xl h-12.5 mx-5 sm:mx-7.5">
+        <label for="search-input" class="sr-only">Search music</label>
+        <input class="w-full h-full border border-slate-300 bg-slate-900 p-3 rounded-xl text-slate-300" type="search" name="search" id="search-input" placeholder="Search...">
       </div>
-    </div>
-  </section>
-  <section class="trending container m-auto my-15 px-5 sm:px-7.5 lg:px-10">
-    <p class="text-2xl mt-15 mb-5">Trending</p>
-    <div class="swiper trending-slider">
-      <div class="swiper-wrapper">
-
+      <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-slate-300 bg-slate-900 scrollbar-thin overflow-auto scrollbar-thumb-slate-800 scrollbar-track-slate-300 absolute top-27.5 z-10 hidden">
+        <button type="button" class="search-result-close-icon absolute right-1 top-1 cursor-pointer" aria-label="Close search results" >
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        <p class="search-result-title text-center text-lg mt-36.5" aria-live="polite">search for musics, genres, ...</p>
+        <div class="search-result-wrapper" aria-live="polite" aria-atomic="false"></div>
       </div>
-    </div>
-  </section>
+    </section>
+    <section class="genres my-15 px-5 sm:px-7.5 lg:px-10">
+      <div class="genres-text text-2xl mt-15 mb-5 flex items-baseline">
+        <h2 class="mr-2">Genres</h2>
+        <div class="genres-container flex text-nowrap overflow-x-auto [&::-webkit-scrollbar]:opacity-0 scrollbar-none"></div>
+      </div>
+      <div class="swiper genres-slider">
+        <div class="swiper-wrapper">
+
+        </div>
+      </div>
+    </section>
+    <section class="recently-added my-15 px-5 sm:px-7.5 lg:px-10">
+      <h2 class="text-2xl mt-15 mb-5">Recently Added</h2>
+      <div class="swiper recently-added-slider">
+        <div class="swiper-wrapper">
+
+        </div>
+      </div>
+    </section>
+    <section class="trending my-15 px-5 sm:px-7.5 lg:px-10">
+      <h2 class="text-2xl mt-15 mb-5">Trending</h2>
+      <div class="swiper trending-slider">
+        <div class="swiper-wrapper">
+
+        </div>
+      </div>
+    </section>
+  </main>
   <footer class="container m-auto h-10 sm:h-12.5 lg:h-15 border-slate-300 border-t backdrop:blur-sm bg-slate-900 flex items-center justify-center">
     <p>Powered by <a href="https://github.com/lRezamn" target="_blank" class="text-violet-600 font-bold">lRezamn</a></p>
   </footer>
