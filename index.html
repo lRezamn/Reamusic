@@ -116,12 +116,12 @@
         <label for="search-input" class="sr-only">Search music</label>
         <input class="w-full h-full border border-slate-300 bg-slate-900 p-3 rounded-xl text-slate-300" type="search" name="search" id="search-input" placeholder="Search...">
       </div>
-      <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-slate-300 bg-slate-900 scrollbar-thin overflow-auto scrollbar-thumb-slate-800 scrollbar-track-slate-300 absolute top-27.5 z-10 hidden">
+      <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-slate-300 bg-slate-900 scrollbar-thin overflow-auto scrollbar-thumb-slate-800 scrollbar-track-slate-300 absolute top-27.5 z-10 hidden" aria-live="polite" aria-atomic="false">
         <button type="button" class="search-result-close-icon absolute right-1 top-1 cursor-pointer" aria-label="Close search results" >
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
         </button>
-        <p class="search-result-title text-center text-lg mt-36.5" aria-live="polite">search for musics, genres, ...</p>
-        <div class="search-result-wrapper" aria-live="polite" aria-atomic="false"></div>
+        <p class="search-result-title text-center text-lg mt-36.5" >search for musics, genres, ...</p>
+        <div class="search-result-wrapper"></div>
       </div>
     </section>
     <section class="genres my-15 px-5 sm:px-7.5 lg:px-10">
