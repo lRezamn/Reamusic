@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="src/css/style.css">
   <title>Reamusic - Discover Your Soundtracks</title>
 </head>
-<body class="bg-slate-950 text-slate-300 overflow-hidden">
-  <div class="loading fixed inset-0 z-50 bg-slate-900 flex flex-col justify-center items-center gap-1">
+<body class="bg-gray-950 text-gray-300 overflow-hidden">
+  <div class="loading fixed inset-0 z-50 bg-gray-900 flex flex-col justify-center items-center gap-1">
     <div class="logo w-45">
       <img class="w-full" src="/images/logo/Reamusic-logo.webp" alt="Reamusic-logo">
     </div>
@@ -24,16 +24,16 @@
   </div>
   <div class="toast-container fixed top-4 right-4 z-60 flex flex-col gap-3 w-[calc(100%-2rem)] max-w-sm" aria-live="polite" aria-atomic="false"></div>
   <audio id="music-player" src=""></audio>
-  <div class="music-player w-full h-40 lg:h-24 flex flex-col bg-slate-900 fixed bottom-0 z-30 border-t lg:border-none hidden">
+  <div class="music-player w-full h-40 lg:h-24 flex flex-col bg-gray-900 fixed bottom-0 z-30 border-t lg:border-none hidden">
     <input class="music-id" type="hidden" name="music-id" value="">
     <div class="h-3/5 p-2 flex justify-between items-center lg:hidden">
       <div class="music-card-mobile h-full flex items-center">
         <div class="music-cover h-full relative aspect-square">
-          <img class="h-full border border-slate-300 rounded-xl" src="" alt="">
-          <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-slate-300 bg-slate-900 group transition duration-400 hidden">
+          <img class="h-full border border-gray-300 rounded-xl" src="" alt="">
+          <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-gray-300 bg-gray-900 group transition duration-400 hidden">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
           </div>
-          <div class="music-cover-filter w-full aspect-square rounded-xl border border-slate-300 bg-black/25 absolute top-0"></div>
+          <div class="music-cover-filter w-full aspect-square rounded-xl border border-gray-300 bg-black/25 absolute top-0"></div>
         </div>
         <div class="music-name ml-5">
           <span class="text-lg">Music Name</span>
@@ -41,20 +41,20 @@
           <span class="text-gray-400">Artist</span>
         </div>
       </div>
-      <span class="time-mobile text-slate-400"><span class="current"></span> / <span class="duration"></span></span>
+      <span class="time-mobile text-gray-400"><span class="current"></span> / <span class="duration"></span></span>
     </div>
     <div class="music-progress w-full">
       <label for="progress" class="sr-only">Track progress</label>
-      <input type="range" min="0" max="100" value="0" name="progress" id="progress" class="w-full h-2 bg-slate-300 accent-violet-600 absolute transition [&::-webkit-slider-thumb]:opacity-0 [&::-moz-range-track]:appearance-none [&::-moz-range-track]:h-2 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-slate-300 [&::-moz-range-progress]:h-2 [&::-moz-range-progress]:rounded-full [&::-moz-range-progress]:bg-violet-600 [&::-moz-range-thumb]:w-0 [&::-moz-range-thumb]:h-0 [&::-moz-range-thumb]:border-0 cursor-pointer">
+      <input type="range" min="0" max="100" value="0" name="progress" id="progress" class="w-full h-2 bg-gray-300 accent-violet-600 absolute transition [&::-webkit-slider-thumb]:opacity-0 [&::-moz-range-track]:appearance-none [&::-moz-range-track]:h-2 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-gray-300 [&::-moz-range-progress]:h-2 [&::-moz-range-progress]:rounded-full [&::-moz-range-progress]:bg-violet-600 [&::-moz-range-thumb]:w-0 [&::-moz-range-thumb]:h-0 [&::-moz-range-thumb]:border-0 cursor-pointer">
     </div>
     <div class="h-full pt-3 pb-1 px-2 flex justify-between">
       <div class="music-card-desktop lg:w-1/3 h-full lg:flex lg:items-center hidden">
         <div class="music-cover h-full relative aspect-square">
-          <img class="h-full border border-slate-300 rounded-xl" src="" alt="">
-          <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-slate-300 bg-slate-900 group transition duration-400 hidden">
+          <img class="h-full border border-gray-300 rounded-xl" src="" alt="">
+          <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-gray-300 bg-gray-900 group transition duration-400 hidden">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
           </div>
-          <div class="music-cover-filter w-full aspect-square rounded-xl border border-slate-300 bg-black/25 absolute top-0"></div>
+          <div class="music-cover-filter w-full aspect-square rounded-xl border border-gray-300 bg-black/25 absolute top-0"></div>
         </div>
         <div class="music-name ml-5">
           <span class="text-lg">Music Name</span>
@@ -77,7 +77,7 @@
         </button>
       </div>
       <div class="lg:w-1/3 h-full flex justify-end items-center gap-3">
-        <span class="time-desktop text-slate-400 lg:inline hidden"><span class="current"></span> / <span class="duration"></span></span>
+        <span class="time-desktop text-gray-400 lg:inline hidden"><span class="current"></span> / <span class="duration"></span></span>
         <div class="volume flex items-center">
           <button type="button" aria-label="mute track" class="unmute w-8 h-8 md:w-10 md:h-10 flex justify-center items-center cursor-pointer">
             <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-2 preview-icon h-4.5 md:w-5 md:h-5"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
@@ -86,13 +86,13 @@
             <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-x preview-icon h-4.5 md:w-5 md:h-5"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></svg>
           </button>
           <label for="volume" class="sr-only">Volume</label>
-          <input type="range" min="0" max="10" value="10" name="volume" id="volume" class="volume-progress w-25 md:w-35 h-1 bg-slate-300 transition accent-violet-600 cursor-pointer">
+          <input type="range" min="0" max="10" value="10" name="volume" id="volume" class="volume-progress w-25 md:w-35 h-1 bg-gray-300 transition accent-violet-600 cursor-pointer">
         </div>
       </div>
     </div>
   </div>
   <header class="container m-auto z-10">
-    <div class="flex justify-between items-center w-full h-10 sm:h-12.5 lg:h-15 px-2.5 lg:px-5 border-slate-300 border-b bg-slate-900">
+    <div class="flex justify-between items-center w-full h-10 sm:h-12.5 lg:h-15 px-2.5 lg:px-5 border-gray-300 border-b bg-gray-900">
       <div class="logo h-full p-0.5">
         <img class="h-full" src="/images/logo/Reamusic-logo.webp" alt="Reamusic">
       </div>
@@ -118,9 +118,9 @@
     <section id="search" class="search flex justify-center pt-15 mb-10 relative z-20">
       <div class="search-input w-full lg:w-3xl h-12.5 mx-5 sm:mx-7.5">
         <label for="search-input" class="sr-only">Search music</label>
-        <input class="w-full h-full border border-slate-300 bg-slate-900 p-3 rounded-xl text-slate-300" type="search" name="search" id="search-input" placeholder="Search...">
+        <input class="w-full h-full border border-gray-300 bg-gray-900 p-3 rounded-xl text-gray-300" type="search" name="search" id="search-input" placeholder="Search...">
       </div>
-      <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-slate-300 bg-slate-900 scrollbar-thin overflow-auto scrollbar-thumb-slate-800 scrollbar-track-slate-300 absolute top-27.5 z-10 hidden" aria-live="polite" aria-atomic="false">
+      <div class="search-result w-[calc(100%-40px)] sm:w-[calc(100%-60px)] lg:w-3xl h-80 rounded-xl mt-1 px-5 border border-gray-300 bg-gray-900 scrollbar-thin overflow-auto scrollbar-thumb-gray-800 scrollbar-track-gray-300 absolute top-27.5 z-10 hidden" aria-live="polite" aria-atomic="false">
         <button type="button" class="search-result-close-icon absolute right-1 top-1 cursor-pointer" aria-label="Close search results" >
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
         </button>
@@ -156,8 +156,8 @@
       </div>
     </section>
   </main>
-  <footer class="container m-auto h-10 sm:h-12.5 lg:h-15 border-slate-300 border-t backdrop:blur-sm bg-slate-900 flex items-center justify-center">
-    <p>Made with <span class="text-violet-600 font-bold">♥</span> by <a href="https://github.com/lRezamn" target="_blank" class="text-violet-600 font-bold">lRezamn</a></p>
+  <footer class="container m-auto h-10 sm:h-12.5 lg:h-15 border-gray-300 border-t backdrop:blur-sm bg-gray-900 flex items-center justify-center">
+    <p>Made with <span class="text-violet-600 font-bold">♥</span> by <a href="https://github.com/lRezamn" target="_blank">lRezamn</a></p>
   </footer>
   <script type="module" src="/src/js/main.js"></script>
 </body>

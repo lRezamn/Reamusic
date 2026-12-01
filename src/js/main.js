@@ -27,7 +27,7 @@ const showToast = (message) => {
     let isMouseOver = false;
 
     toastContainer.insertAdjacentHTML("beforeend", `
-        <div class="toast bg-slate-900 border border-slate-300 rounded-xl shadow-lg text-sm overflow-x-hidden z-80" role="status">
+        <div class="toast bg-gray-900 border border-gray-300 rounded-xl shadow-lg text-sm overflow-x-hidden z-80" role="status">
             <div class="p-4 flex items-center gap-2">
                 <div class="toast-message w-88 flex items-center gap-2">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-exclamation-point preview-icon toast-icon shrink-0"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
@@ -268,11 +268,11 @@ const search = () => {
                         <div class="music-result h-25 flex justify-between items-center">
                             <div class="music-card h-full flex items-center">
                                 <div class="music-cover h-full relative py-3">
-                                    <img class="h-full rounded-xl border border-slate-300" src="${music.cover}" alt="" decoding="async">
-                                    <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-slate-300 bg-slate-900 group transition duration-400 hidden">  
+                                    <img class="h-full rounded-xl border border-gray-300" src="${music.cover}" alt="" decoding="async">
+                                    <div class="music-cover-fallback w-full h-full aspect-square flex justify-center items-center rounded-xl border border-gray-300 bg-gray-900 group transition duration-400 hidden">  
                                         <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
                                     </div>
-                                    <div class="music-cover-filter w-full aspect-square rounded-xl border border-slate-300 bg-black/25 absolute top-3"></div>
+                                    <div class="music-cover-filter w-full aspect-square rounded-xl border border-gray-300 bg-black/25 absolute top-3"></div>
                                 </div>
                                 <div class="music-name ml-5">
                                     <span>${music.title}</span>
@@ -281,7 +281,7 @@ const search = () => {
                                 </div>
                             </div>
                             <div class="play-btn">
-                                <button type="button" aria-label="Play ${music.title}" class="rounded-full bg-violet-600 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-900 transition duration-400 cursor-pointer">Play</button>
+                                <button type="button" aria-label="Play ${music.title}" class="rounded-full bg-violet-600 px-4 py-2 text-sm font-semibold text-gray-300 hover:bg-violet-900 transition duration-400 cursor-pointer">Play</button>
                             </div>
                         </div>
                         <hr>
@@ -311,12 +311,12 @@ const musicSlider = (musics, className) => {
         sliderContainer.insertAdjacentHTML("beforeend", `
             <div class="swiper-slide music-card w-60">
                 <div class="music-cover relative w-full mb-2.5 aspect-square">
-                    <img class="music-cover-img w-full rounded-xl border border-slate-300 contrast-125" src="${music.cover}" alt="" decoding="async">
-                    <div class="music-cover-fallback w-full h-full flex justify-center items-center rounded-xl border border-slate-300 bg-slate-900 hidden">
+                    <img class="music-cover-img w-full rounded-xl border border-gray-300 contrast-125" src="${music.cover}" alt="" decoding="async">
+                    <div class="music-cover-fallback w-full h-full flex justify-center items-center rounded-xl border border-gray-300 bg-gray-900 hidden">
                         <svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 24 24" fill="none" stroke="#7f22fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
                     </div>
-                    <div class="music-cover-filter w-full h-full flex justify-end md:justify-center items-end md:items-center rounded-xl border border-slate-300 bg-black/25 md:hover:bg-black/80 group absolute top-0 transition duration-400">
-                        <button type="button" aria-label="Play ${music.title}" class="m-1 md:m-0 md:w-13 md:h-13 flex justify-center items-center md:rounded-full md:bg-violet-600 md:hover:bg-violet-900 cursor-pointer md:border md:border-white transition duration-400 md:opacity-0 md:group-hover:opacity-100" title="play">
+                    <div class="music-cover-filter w-full h-full flex justify-end md:justify-center items-end md:items-center rounded-xl border border-gray-300 bg-black/25 md:hover:bg-black/80 group absolute top-0 transition duration-400">
+                        <button type="button" aria-label="Play ${music.title}" class="m-1 md:m-0 md:w-13 md:h-13 flex justify-center items-center md:rounded-full md:bg-violet-600 md:hover:bg-violet-900 cursor-pointer md:border md:border-gray-300 transition duration-400 md:opacity-0 md:group-hover:opacity-100" title="play">
                             <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="#7f22fe" stroke="#cad5e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play preview-icon"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>
                         </button>
                     </div>
@@ -358,7 +358,7 @@ const genresSlider = () => {
         }
         else {
             genresContainer.insertAdjacentHTML("beforeend", `
-                  <button type="button" aria-pressed="false" class="text-xs md:text-sm font-bold my-1 py-2 px-3 mx-2 bg-slate-900  rounded-xl cursor-pointer hover:text-gray-400 hover:bg-transparent transition duration-300">${genre}</button>
+                  <button type="button" aria-pressed="false" class="text-xs md:text-sm font-bold my-1 py-2 px-3 mx-2 bg-gray-900  rounded-xl cursor-pointer hover:text-gray-400 hover:bg-transparent transition duration-300">${genre}</button>
         `)
             genresContainer.lastElementChild.addEventListener("click",() => {
                 currentGenre = genre
